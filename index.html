@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto final</title>
+    <script src="js/script.js" defer></script>
+
+    <!-- type="module" faz nao funcionar o onclick-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="containerContainerTarefas">
+        <div id="containerEditarECriar">
+            <div id="divTituloFuncao">
+                <h4>Criar tarefa</h4>
+            </div>
+
+            <input type="text" maxlength="50" id="titulo" placeholder="Titulo">
+            <textarea id="descricao" placeholder="Descricao"></textarea>
+            <select id="prioridade">
+                <option value="alta">prioridade alta</option>
+                <option value="media">prioridade media</option>
+                <option value="baixa">prioridade baixa</option>
+            </select>
+            <input type="date" id="inputPrazo">
+            <hr>
+            <div id="divBotao">
+                <button onclick="criarOUmudarTarefa('criar')">Tarefa +</button>
+            </div>
+        </div>
+        <div id="containerMostrarTarefas">
+            <br>
+            <h4 style="font-size: 30px;">Tarefas</h4>
+            <select id="selectFiltrar">
+                <option value="todas">Todas</option>
+                <option value="filtrarPendentes">Filtar por pendentes</option>
+                <option value="filtrarConcluidas">Filtar por concluidas</option>
+                <option value="filtrarAtrazadas">Filtar por atrazadas</option>
+            </select>
+            <select id="selectOrdem">
+                <option value="ordenarPrazo">Ordenar por prazo</option>
+                <option value="ordenarPrioridade">Ordenar por prioridade</option>
+            </select>
+            <div id="container"></div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
